@@ -3,6 +3,8 @@
 A small 3D survival game built with **Three.js** and **Vite**.
 
 You play as a frog trying to survive against waves of enemies on a green checkerboard map. The game includes movement, attacks, dash ability, houses with collision, health system, score, levels, and a final boss fight.
+<img width="1920" height="993" alt="frog game" src="https://github.com/user-attachments/assets/81fdd1c7-a79e-4da6-b959-96bc1a010843" />
+
 
 ## Features
 
